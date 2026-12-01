@@ -106,6 +106,18 @@
             step="0.1"
             value="1"
         /></label>
+        <details id="reel-screening">
+          <summary>REEL Together screening appointment <span>+</span></summary>
+          <p>Share a proposed archive station and UTC start time. No connected room or synchronized playback.</p>
+          <label>Archive station<select id="reel-screening-channel"></select></label>
+          <button type="button" id="reel-screening-create">Create invitation (+5 min)</button>
+          <label>Share or paste invitation JSON<textarea id="reel-screening-code" maxlength="1024" rows="4" spellcheck="false"></textarea></label>
+          <button type="button" id="reel-screening-inspect">Inspect invitation</button>
+          <button type="button" id="reel-screening-clear">Clear</button>
+          <p id="reel-screening-summary"></p>
+          <p id="reel-screening-notice" role="status"></p>
+          <p>Use your own authorized media separately. This does not control a cabinet or the game stream.</p>
+        </details>
         <details id="pairing">
           <summary>Connect a PC or share this room <span>+</span></summary>
           <p>
@@ -162,5 +174,6 @@
       </button>
     </main>
     <script type="module" src="/src/main.ts"></script>
+    <script type="module" src="/src/reel-screening-desk.mjs"></script>
   </body>
 </html>
